@@ -8,7 +8,7 @@
 
 📍 Princeton
 
-- 💼 Currently: Analyst
+- 💼 Currently: Engineering Analyst
 - 🌱 Learning: Kotlin and C++
 - ⚡ Fun fact: I have a dog, Coco (:
 
