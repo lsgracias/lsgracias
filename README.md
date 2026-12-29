@@ -1,9 +1,37 @@
-## Hello world, I'm Lauren!
+## Hello world, I'm Lauren! 👋
 
-🎓 Senior at Syracuse University, studying Applied Data Analytics
+🎓 Applied Data Science, Syracuse University, Class of 2026
+🎓 Computer Science, Georgia Institute of Technology, Class of 2028
 
-🔭 Aspiring Data Scientist & Machine Learning Engineer
+🔭 Aspiring Machine Learning Engineer & Game Developer
 
+📍 Princeton
+
+- 💼 Currently: Analyst
+- 🌱 Learning: Kotlin and C++
+- ⚡ Fun fact: I have a dog, Coco (:
+
+### 🚀 Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| [Restaurant Finder](https://github.com/lsgracias/IST488Final) ([live app](https://ist488final.streamlit.app/)) | Multi-agent app that recommends restaurants in Upstate NY. Team project; I built the Discovery Agent. | Python, Streamlit, GPT-4o, ChromaDB |
+| [Social Media Investment Decisions](https://github.com/lsgracias/Social_Media_Investment_Decisions) | Turns social media sentiment about stocks into Invest/Hold/Avoid signals. I led the team. | Python, FinBERT |
+| [Melanoma Detection](https://github.com/lsgracias/Melanoma_Detection) | Deep learning team project that classifies skin lesion images as melanoma or benign. | Python, CNNs, Azure |
+| [Planetary Fact Chat](https://github.com/lsgracias/Planetary_Fact_Chat) | Chatbot that answers questions about planets, made to learn RAG from scratch. | Python, RAG |
+| [MindFeed](https://github.com/lsgracias/MindFeed) | iOS app concept that turns learning topics into a scrollable feed of short videos. | Swift |
+
+### 🛠️ Tools
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat&logo=streamlit&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+
+### 📫 Let's connect
+
+[LinkedIn](https://www.linkedin.com/in/lauren-gracias/)
 
 <!--
 **lsgracias/lsgracias** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
