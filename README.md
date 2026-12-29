@@ -1,6 +1,7 @@
 ## Hello world, I'm Lauren! 👋
 
 🎓 Applied Data Science, Syracuse University, Class of 2026
+
 🎓 Computer Science, Georgia Institute of Technology, Class of 2028
 
 🔭 Aspiring Machine Learning Engineer & Game Developer
