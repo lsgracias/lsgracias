@@ -20,7 +20,7 @@
 | [NPC Playground](https://github.com/NEXIS-Syracuse/scoobydoo) | Chat with 10 video game characters from Pokémon, Stardew Valley and Super Smash Bros., each with their own personality and speaking style. Team project; I worked on the app and the Stardew Valley and Smash characters. | Python, Streamlit, OpenAI API |
 | [Melanoma Detection](https://github.com/lsgracias/Melanoma_Detection) | Deep learning team project that classifies skin lesion images as melanoma or benign. | Python, CNNs, Azure |
 | [Planetary Fact Chat](https://github.com/lsgracias/Planetary_Fact_Chat) | Chatbot that answers questions about planets, made to learn RAG from scratch. | Python, RAG |
-| [MindFeed](https://github.com/lsgracias/MindFeed) | iOS app concept that turns learning topics into a scrollable feed of short videos. | Swift |
+| [MindFeed](https://github.com/lsgracias/MindFeed) | iOS app concept that turns learning topics into a scrollable feed of short videos using LLMs. | Swift |
 
 ### 🛠️ Tools
 
